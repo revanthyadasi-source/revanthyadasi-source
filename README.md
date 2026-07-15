@@ -132,7 +132,8 @@ Every major milestone, challenge, and improvement of Genesis is documented throu
 # 🌐 Connect With Me
 
 - 💻 GitHub: https://github.com/revanthyadasi-source
-- 💼 LinkedIn: YOUR-LINKEDIN-URL
+- 💼 LinkedIn: www.linkedin.com/in/
+revanth-yadasi-0ab572378
 - 📧 Email: revanthyadasi@gmail.com
 
 ---
