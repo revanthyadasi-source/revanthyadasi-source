@@ -4,31 +4,37 @@
 🧠 Founder of Neuro Brain • 🚀 Building Genesis • 💻 B.Tech CSE Student
 </h3>
 
----
-
-## 🚀 About Me
-
-I'm a Computer Science student passionate about Artificial Intelligence, Automation, and Software Development.
-
-I'm currently building **Genesis**, an AI Workspace designed to bring together AI models, intelligent agents, memory, automation, and workflows into a unified platform under **Neuro Brain**.
-
-I enjoy learning by building real-world projects, documenting my journey, and continuously improving my engineering skills.
+<p align="center">
+Passionate about Artificial Intelligence, Automation, and Software Development.<br>
+Learning by building real-world projects and sharing the journey publicly.
+</p>
 
 ---
 
-## 🧠 Current Focus
+# 🚀 About Me
 
-- 🚀 Building **Genesis**
-- 🤖 AI Agents & Automation
-- 🧩 Software Engineering
-- 📚 Open Source Learning
-- 💡 Problem Solving
+I'm a B.Tech Computer Science student passionate about building AI-powered applications and learning modern software engineering through real-world projects.
+
+Currently, I'm building **Genesis**, an AI Workspace under **Neuro Brain** that aims to bring together AI models, intelligent agents, long-term memory, automation, and productivity into one unified platform.
+
+I enjoy documenting my progress, contributing to open-source, and continuously improving my technical skills.
 
 ---
 
-## 🛠 Tech Stack
+# 🧠 Currently Building
+
+- 🚀 Genesis – AI Workspace
+- 🤖 AI Agents
+- ⚡ Automation Workflows
+- 📖 Neuro Brain Development Journal
+- 💻 Open Source Projects
+
+---
+
+# 🛠 Tech Stack
 
 ### Languages
+
 - Python
 - Java
 - C
@@ -38,6 +44,7 @@ I enjoy learning by building real-world projects, documenting my journey, and co
 - JavaScript
 
 ### Tools & Technologies
+
 - Git
 - GitHub
 - VS Code
@@ -46,20 +53,25 @@ I enjoy learning by building real-world projects, documenting my journey, and co
 - Notion
 
 ### Currently Learning
+
 - FastAPI
 - React
 - Docker
 - LangChain
-- RAG
 - PostgreSQL
+- RAG (Retrieval-Augmented Generation)
 
 ---
 
-## 📌 Featured Project
+# 🚀 Featured Project
 
-### 🧠 Genesis
+## 🧠 Genesis
 
-An AI Workspace that aims to combine:
+Genesis is an AI Workspace being developed under **Neuro Brain**.
+
+### Vision
+
+Create one intelligent workspace capable of integrating:
 
 - Multiple AI Models
 - AI Agents
@@ -68,39 +80,63 @@ An AI Workspace that aims to combine:
 - Project Workspaces
 - Future Plugin Support
 
-Built under **Neuro Brain**.
+Current Version:
+
+**Genesis v0.1**
 
 ---
 
-## 🎯 2026 Goals
+# 📊 Current Status
 
-- ✅ Build Genesis step by step
-- 🌱 Learn modern AI technologies
+🟢 Building: **Genesis**
+
+🧠 Organization: **Neuro Brain**
+
+📚 Learning:
+- AI Engineering
+- Software Development
+- Automation
+- Modern Web Technologies
+
+🎯 Latest Achievement:
+- ✅ Genesis v0.1 launched
+- ✅ Started documenting the complete development journey
+
+---
+
+# 🎯 2026 Goals
+
+- 🚀 Build Genesis step by step
+- 🌱 Master AI Engineering
 - 💻 Contribute to Open Source
-- 🚀 Create production-ready AI projects
+- 📚 Learn FastAPI, React, Docker & LangChain
 - 🎓 Secure an AI/Software Internship
+- 🌍 Build products that solve real problems
 
 ---
 
-## 📈 GitHub Stats
+# 📈 GitHub Stats
 
-> GitHub Stats and Streak cards will be added soon.
+> GitHub statistics and contribution cards will be added soon.
 
 ---
 
-## 📖 Development Journey
+# 📖 Development Journey
 
 I believe in **Building in Public**.
 
-Every major milestone of Genesis is documented through my development journal as I continue learning and improving.
+Every major milestone, challenge, and improvement of Genesis is documented through the **Neuro Brain Journal**, allowing me to track my progress while continuously learning.
 
 ---
 
-## 📫 Connect With Me
+# 🌐 Connect With Me
 
-- GitHub: https://github.com/revanthyadasi-source
-- LinkedIn: *(Updating Soon)*
+- 💻 GitHub: https://github.com/revanthyadasi-source
+- 💼 LinkedIn: YOUR-LINKEDIN-URL
+- 📧 Email: revanthyadasi@gmail.com
 
 ---
 
-⭐ *"Every expert was once a beginner. Every great product started with Version 1."*
+<h3 align="center">
+⭐ "Every expert was once a beginner. Every great product started with Version 1."
+</h3>
